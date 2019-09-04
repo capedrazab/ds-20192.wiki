@@ -7,8 +7,11 @@
 ## Contenido
 
 ### Introducción
-* Computación paralela. Generalidades.
+* Computación paralela. 
+ * [pdf](https://github.com/capedrazab/ds-20192/blob/master/introduccion_computacion_paralela.pdf)
 * Modelos de paralelismo.
+ * [pdf](https://github.com/capedrazab/ds-20192/blob/master/2-modelosParalelismo.pdf)
+ * [pdf](https://github.com/capedrazab/ds-20192/blob/master/3-AnalisisRendimiento.pdf)
 * Medición de rendimiento.
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenMP
@@ -68,4 +71,8 @@
   * Impelementación y sustentación Hadoop 10%
 
 * Artículo de proyecto - 50%
+
+
+
+
 
