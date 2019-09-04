@@ -61,7 +61,11 @@
 
 ## Evaluación
 * Proyecto - 
-** Implementación OpenMP
-** Implementación OpenMP
+  * Implementación OpenMP
+  * Implementación CUDA
+  * Implementación OpenCL
+  * Implementación OpenMPI
+  * Impelementación Hadoop
+
 * Artículo de proyecto - 35%
 * Prácticas 30%
