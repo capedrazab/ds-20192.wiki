@@ -52,4 +52,11 @@
 * Comandos Hadoop
 
 ## Bibliografía
+* Programming massively parallel processos, Kirk David, Hwu Wen-Mei. Editorial Morgan Kaufmann. 2010.
+* CUDA by example. Sanders Jason, Kandrot Edward. Editorial Addison Wesley. 2011.
+* Parallel Programming. Rauber Thomas, Rnger Gudula. Editorial Springer. 2010.
+* CUDA programming guide [CPG](https://docs.nvidia.com/cuda/cuda-c-programming-guide/index.html)
+* OpenMP reference guides [web](https://www.openmp.org/resources/refguides/)
+* OpenCL web page [web](https://www.khronos.org/opencl/)
+
 
