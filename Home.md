@@ -59,4 +59,9 @@
 * OpenMP reference guides [web](https://www.openmp.org/resources/refguides/)
 * OpenCL web page [web](https://www.khronos.org/opencl/)
 
-
+## Evaluación
+* Proyecto - 
+** Implementación OpenMP
+** Implementación OpenMP
+* Artículo de proyecto - 35%
+* Prácticas 30%
