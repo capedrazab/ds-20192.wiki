@@ -60,12 +60,12 @@
 * OpenCL web page [web](https://www.khronos.org/opencl/)
 
 ## Evaluación
-* Proyecto - 
-  * Implementación OpenMP
-  * Implementación CUDA
-  * Implementación OpenCL
-  * Implementación OpenMPI
-  * Impelementación Hadoop
+* Proyecto:
+  * Implementación y sustentación OpenMP 10%
+  * Implementación y sustentación CUDA 10%
+  * Implementación y sustentación OpenCL 10%
+  * Implementación y sustentación OpenMPI 10%
+  * Impelementación y sustentación Hadoop 10%
 
-* Artículo de proyecto - 35%
-* Prácticas 30%
+* Artículo de proyecto - 50%
+
