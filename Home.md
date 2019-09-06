@@ -59,6 +59,9 @@
 * OpenMP reference guides [web](https://www.openmp.org/resources/refguides/)
 * OpenCL web page [web](https://www.khronos.org/opencl/)
 
+
+[Carpeta compartida](https://www.dropbox.com/sh/50a6hp4fgl5ov98/AAA-tMV5jJQXfJ0wcTQON3sWa?dl=0)
+
 ## Evaluación
 * Proyecto:
   * Implementación y sustentación OpenMP 10%
