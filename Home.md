@@ -18,6 +18,8 @@
 * Secciones
 * Data sharing
 * Tasks
+    * OpenMP reference guides [web](https://www.openmp.org/resources/refguides/)
+    * 
 
 ### Paralelismo con arquitecturas de memoria compartida - CUDA
 
