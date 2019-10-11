@@ -24,8 +24,8 @@
 ### Paralelismo con arquitecturas de memoria compartida - CUDA
 
 * Arquitectura de GPUs
-* Jerarquía de Hilos.
-* Jerarquía de memoria.
+* Jerarquía de Hilos
+* Jerarquía de memoria
 * Sincronización
 * Manejo de errores
 * Material de NVIDIA: [Introduction to CUDA Platform](https://github.com/capedrazab/ds-20192/blob/master/Introduction_to_CUDA_Platform.pptx) - [Introduction to CUDA C](https://github.com/capedrazab/ds-20192/blob/master/Introduction_to_CUDA_C.pptx)
