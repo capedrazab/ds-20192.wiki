@@ -28,6 +28,7 @@
 * Jerarquía de memoria.
 * Sincronización
 * Manejo de errores
+Material de NVIDIA [ppt](https://github.com/capedrazab/ds-20192/blob/master/Introduction_to_CUDA_C.pptx)[ppt](https://github.com/capedrazab/ds-20192/blob/master/Introduction_to_CUDA_Platform.pptx)
 
 ### Paralelismo con arquitecturas de memoria compartida - OpenCL
 
