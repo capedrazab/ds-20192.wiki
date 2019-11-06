@@ -45,7 +45,7 @@
 * Envío y recepción
 * Operaciones colectivas
 * Clusters en la nube
-
+  * OpenMPI slides [pdf](https://github.com/capedrazab/ds-20192/blob/master/6-MPI.pdf)
 
 ### Paralelismo con arquitecturas de memoria distribuida - Hadoop
 
